@@ -1,6 +1,6 @@
 # A
 
-![A](https://en.wikipedia.org/wiki/A_(Cyrillic)#/media/File:Cyrillic_letter_A_-_uppercase_and_lowercase.svg)
+![A](https://upload.wikimedia.org/wikipedia/commons/8/81/Cyrillic_letter_A_-_uppercase_and_lowercase.svg)
 
 ## 文字としてのA
 * Aはアルファベットの最初の文字 (Oxford Dictionary)
