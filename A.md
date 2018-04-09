@@ -13,11 +13,11 @@
 
 ## 2.(英語)不定冠詞としてのA
 [Oxford Living Dictionary](https://en.oxforddictionaries.com/definition/a)を参考
-1 テキストや会話において人・ものが最初に言及される時に使われる  
-> _A man came out of the room._
+1. テキストや会話において人・ものが最初に言及される時に使われる  
+    > _A man came out of the room._
 
-2 人・物の集団の一員・一部であるということを示す場合に使われる  
-> _He is a lawyer._
+2. 人・物の集団の一員・一部であるということを示す場合に使われる  
+    > _He is a lawyer._
 
-3 割合・定量を表す (〜につき/〜で)  
-> _Typing 60 words a minute._
+3. 割合・定量を表す (〜につき/〜で)  
+    > _Typing 60 words a minute._
